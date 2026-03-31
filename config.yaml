@@ -1,0 +1,9 @@
+# config.yaml
+project:
+  user_agent: "Text2KG-DB/1.0 (yuchen.zhou@tum.de)"
+  default_timeout: 30
+  default_sleep: 0.5
+
+
+
+
