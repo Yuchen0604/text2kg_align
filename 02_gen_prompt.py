@@ -74,7 +74,7 @@ def update_match_stats_csv(qid: str, prompts_count: int, csv_path: Path):
     except Exception as e:
         logger.error(f"Failed to update statistics CSV file for QID {qid}: {e}")
 
-def generate_prompts(base_path: Path, csv_path: Path):
+def generate_prompts(base_path: Path, csv_path: Path, output_root: Path):
     """
     遍历 align 文件夹，基于匹配结果生成 Prompt。
     """
@@ -101,7 +101,7 @@ def generate_prompts(base_path: Path, csv_path: Path):
         # 输入：上一阶段生成的匹配文件
         input_path = entity_dir / 'triple_sentence_match.json'
         # 输出：生成的 Prompt 文件
-        output_path = entity_dir / 'evaluate_prompt.jsonl'
+        output_path = output_root / f"{entity_folder_name}_prompt.jsonl"
         
         if not input_path.exists():
             continue
@@ -174,6 +174,9 @@ if __name__ == '__main__':
     LOG_FILE = LOG_DIR / "generate_prompts_global.log"
     STATS_CSV = STATS_DIR / "match_stats.csv"
 
+    OUTPUT_ROOT = ROOT_PATH / "eval_prompt" / args.category / PART_DIR
+    OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
+
     logging.basicConfig(
         level=logging.WARNING,
         format='%(asctime)s - %(levelname)s - %(message)s',
@@ -187,4 +190,4 @@ if __name__ == '__main__':
     if not BASE_WORKING_PATH.exists():
         logger.error(f"Working directory not found: {BASE_WORKING_PATH}")
     else:
-        generate_prompts(BASE_WORKING_PATH, STATS_CSV)
+        generate_prompts(BASE_WORKING_PATH, STATS_CSV, OUTPUT_ROOT)

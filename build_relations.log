@@ -1,0 +1,47 @@
+2026-06-24 16:16:44 [INFO] Starting build_relations_csv.
+2026-06-24 16:16:44 [INFO] Loaded 710 predicate descriptions from existing CSV.
+2026-06-24 16:16:46 [INFO] Collected 619 unique relations from re_data.
+2026-06-24 16:16:46 [INFO] 619 relations in re_data, 581 already have descriptions, 38 need fetching.
+2026-06-24 16:16:46 [INFO] Fetching 38 missing predicates in 1 batches.
+2026-06-24 16:16:46 [INFO] Batch 1/1 (38 predicates)...
+2026-06-24 16:16:47 [INFO]   P276 (location) -> location of the object, structure or event; use P131 to indicate the containing ...
+2026-06-24 16:16:47 [INFO]   P4584 (first appearance) -> work in which a fictional/mythical character or entity first appeared
+2026-06-24 16:16:47 [INFO]   P2868 (subject has role) -> role held by the item the statement appears on ("subject") in the context of tha...
+2026-06-24 16:16:47 [INFO]   P4777 (has boundary) -> element that's on the two dimensional border that surrounds the subject; the lim...
+2026-06-24 16:16:47 [INFO]   P61 (discoverer or inventor) -> subject who discovered, first described, invented, or developed this discovery o...
+2026-06-24 16:16:47 [INFO]   P205 (basin country) -> country that have drainage to/from or border the body of water
+2026-06-24 16:16:47 [INFO]   P885 (origin of the watercourse) -> main source of a river, stream or lake
+2026-06-24 16:16:47 [INFO]   P8450 (peak bagging classification) -> recognised peak bagging classification of a mountain or hill
+2026-06-24 16:16:47 [INFO]   P3815 (volcano observatory) -> institution that monitors this volcanic landform or phenomenon
+2026-06-24 16:16:47 [INFO]   P3137 (parent peak) -> higher peak whose territory this peak resides in, where the territory is defined...
+2026-06-24 16:16:47 [INFO]   P7479 (key col) -> lowest col on the highest-running ridge path connecting to an even higher point
+2026-06-24 16:16:47 [INFO]   P4688 (geomorphological unit) -> topographic or bathymetric feature to which this geographical item belongs
+2026-06-24 16:16:47 [INFO]   P7309 (has climbing route) -> route used to get closer to a high point
+2026-06-24 16:16:47 [INFO]   P1049 (worshipped by) -> religion or group/civilization that worships a given deity
+2026-06-24 16:16:47 [INFO]   P6803 (taxon found at location) -> plant or animals taxon described as present in location, not countries or first-...
+2026-06-24 16:16:47 [INFO]   P1427 (start point) -> starting place of this journey, flight, voyage, trek, migration etc.
+2026-06-24 16:16:47 [INFO]   P3938 (named by) -> person or organisation that coined the name; use as qualifier for P2561 and its ...
+2026-06-24 16:16:47 [INFO]   P2175 (medical condition treated) -> disease that this pharmaceutical drug, procedure, or therapy is used to treat
+2026-06-24 16:16:47 [INFO]   P3780 (active ingredient in) -> is part of and forms biologically active component. Inverse of "has active ingre...
+2026-06-24 16:16:47 [INFO]   P703 (found in taxon) -> the taxon in which the item can be found
+2026-06-24 16:16:47 [INFO]   P3335 (associated hazard) -> hazards implicit in the subject item: that a sign warns of; that one may encount...
+2026-06-24 16:16:47 [INFO]   P196 (minor planet group) -> is in grouping of minor planets according to similar orbital characteristics
+2026-06-24 16:16:47 [INFO]   P720 (asteroid spectral type) -> spectral classifications of asteroids based on spectral shape, color, and albedo
+2026-06-24 16:16:47 [INFO]   P397 (parent astronomical body) -> major astronomical body the item belongs to
+2026-06-24 16:16:47 [INFO]   P65 (site of astronomical discovery) -> the place where an astronomical object was discovered (observatory, satellite)
+2026-06-24 16:16:47 [INFO]   P398 (child astronomical body) -> minor body that belongs to the item
+2026-06-24 16:16:47 [INFO]   P744 (asteroid family) -> population of asteroids that share similar proper orbital elements
+2026-06-24 16:16:47 [INFO]   P5572 (expressed in) -> gene or protein is expressed during a specific condition/cell cycle/process/form
+2026-06-24 16:16:47 [INFO]   P688 (encodes) -> the product of a gene (protein or RNA)
+2026-06-24 16:16:47 [INFO]   P2293 (genetic association) -> general link between a disease and the causal genetic entity, if the detailed me...
+2026-06-24 16:16:47 [INFO]   P1916 (gene substitution association with) -> disease caused or associated with the substitution of this gene
+2026-06-24 16:16:47 [INFO]   P1918 (altered regulation leads to) -> this property should link a gene and a disease due to altered regulation
+2026-06-24 16:16:47 [INFO]   P1910 (decreased expression in) -> indicates that a decreased expression of the subject gene is found in the object...
+2026-06-24 16:16:47 [INFO]   P1911 (increased expression in) -> this property should link a gene and a disease and indicate that an increased ex...
+2026-06-24 16:16:47 [INFO]   P1057 (chromosome) -> chromosome on which an entity is localized
+2026-06-24 16:16:47 [INFO]   P684 (ortholog) -> orthologous gene in another species (use with 'species' qualifier)
+2026-06-24 16:16:47 [INFO]   P680 (molecular function) -> represents gene ontology function annotations
+2026-06-24 16:16:47 [INFO]   P2548 (strand orientation) -> orientation of gene on double stranded DNA molecule
+2026-06-24 16:16:47 [INFO] API fetch complete. Found: 38, Not found: 0, Errors: 0
+2026-06-24 16:16:47 [INFO] Output written to: re_data_relations.csv (619 relations)
+2026-06-24 16:16:47 [INFO] Done.

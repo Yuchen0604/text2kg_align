@@ -1,0 +1,23 @@
+============================================================
+RE DATA STATISTICS (all categories combined)
+============================================================
+  Total sentences        : 161711
+  Total unique entities  : 16441
+  Total triples          : 345724
+  Total unique relations : 619
+
+[ PER CATEGORY ]
+  Category                Sentences  Entities  Triples  Relations
+  --------------------------------------------------------------
+  album                       13291      1700    27049        129
+  film                        27290      1721    70086        285
+  human                       59992      1861   115024        410
+  river                       11799      1836    28822         92
+  mountain                     4724      1723     9211         84
+  building                     6745      1546    13008        191
+  business                    15252      1677    28550        237
+  human_settlement             4749      1680    12683        127
+  literary_work               15759      1741    38685        234
+  chemical                       88        19      137          9
+  asteroid                     1271       420     1584         28
+  gene                          751       519      885         15

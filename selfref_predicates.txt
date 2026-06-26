@@ -1,0 +1,102 @@
+Loaded 10074 self-reference records.
+
+Predicate                                      Count
+-----------------------------------------------------
+derivative work                                 2931
+present in work                                 2024
+recording or performance of                      651
+characters                                       600
+based on                                         512
+product or material produced                     491
+country                                          411
+has edition or translation                       381
+part of the series                               335
+performer                                        231
+said to be the same as                           159
+main subject                                     147
+narrative location                               119
+partially coincident with                         88
+historic county                                   84
+depicts                                           77
+headquarters location                             74
+tracklist                                         63
+set during recurring event                        58
+takes place in fictional universe                 54
+subclass of                                       39
+named after                                       36
+facet of                                          36
+stock exchange                                    32
+contains settlement                               31
+edition or translation of                         28
+has part(s)                                       27
+has effect                                        26
+instance of                                       23
+genre                                             18
+operator                                          17
+theme music                                       16
+alternate universe counterpart                    16
+uses                                              16
+soundtrack release                                14
+music created for                                 10
+composer                                          10
+depicted by                                       10
+capital                                           10
+located in the administrative territorial entity      9
+noble title                                        8
+fictional or mythical analog of                    8
+set in period                                      8
+has use                                            7
+music video                                        6
+sport                                              6
+inspired by                                        5
+plot expanded in                                   5
+native language                                    5
+has lyrics                                         5
+location of formation                              5
+located in or next to body of water                5
+notable work                                       4
+location                                           4
+cognomen                                           4
+nomen gentilicium                                  4
+capital of                                         4
+filming location                                   3
+color                                              3
+languages spoken, written or signed                3
+origin of the watercourse                          3
+significant place                                  3
+manufacturer                                       3
+item operated                                      3
+associated cadastral district                      3
+part of                                            2
+manifestation of                                   2
+child                                              2
+occupation                                         2
+used by                                            2
+located in protected area                          2
+replaces                                           2
+organizational divisions                           2
+brand                                              2
+twinned administrative body                        2
+published in                                       1
+has characteristic                                 1
+references work, tradition or theory               1
+has spin-off                                       1
+modified version of                                1
+followed by                                        1
+studied by                                         1
+has works in the collection                        1
+father                                             1
+creator                                            1
+dedicated to                                       1
+civil rank                                         1
+coextensive with                                   1
+religion or worldview                              1
+structure replaces                                 1
+structure replaced by                              1
+child organization or unit                         1
+owner of                                           1
+separated from                                     1
+located in/on physical feature                     1
+motif represents                                   1
+encodes                                            1
+ortholog                                           1

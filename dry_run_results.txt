@@ -1,0 +1,1284 @@
+
+######################################################################
+  CATEGORY: ALBUM
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 22
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                25618           25618  (+0)
+  Triples total                            48956          48934  (-22)
+  Triples 1-hop                            37447           37447  (+0)
+  Triples 2-hop                            11509          11487  (-22)
+  Avg triples/sentence                      1.91         1.91  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   16234  ( 63.4%)  #############
+  2 triple(s):    4042  ( 15.8%)  ###
+  3 triple(s):    2008  (  7.8%)  ##
+  4 triple(s):    1248  (  4.9%)  #
+  5+ triple(s):   2086  (  8.1%)  ##
+  --- After ---
+  1 triple(s):   16238  ( 63.4%)  #############
+  2 triple(s):    4040  ( 15.8%)  ###
+  3 triple(s):    2009  (  7.8%)  ##
+  4 triple(s):    1249  (  4.9%)  #
+  5+ triple(s):   2082  (  8.1%)  ##
+
+  Top 3 sentences by triple count:
+    Before: [22, 20, 19]
+    After:  [22, 20, 19]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 21574
+  Sentences dropped        : 12325
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                25618       13293  (-12325)
+  Triples total                            48956       27382  (-21574)
+  Triples 1-hop                            37447       18850  (-18597)
+  Triples 2-hop                            11509         8532  (-2977)
+  Avg triples/sentence                      1.91         2.06  (+0.15)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   16234  ( 63.4%)  #############
+  2 triple(s):    4042  ( 15.8%)  ###
+  3 triple(s):    2008  (  7.8%)  ##
+  4 triple(s):    1248  (  4.9%)  #
+  5+ triple(s):   2086  (  8.1%)  ##
+  --- After ---
+  1 triple(s):    7023  ( 52.8%)  ###########
+  2 triple(s):    2946  ( 22.2%)  ####
+  3 triple(s):    1375  ( 10.3%)  ##
+  4 triple(s):     841  (  6.3%)  #
+  5+ triple(s):   1108  (  8.3%)  ##
+
+  Top 3 sentences by triple count:
+    Before: [22, 20, 19]
+    After:  [21, 19, 18]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 318
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                25618           25618  (+0)
+  Triples total                            48956         48638  (-318)
+  Triples 1-hop                            37447          37424  (-23)
+  Triples 2-hop                            11509         11214  (-295)
+  Avg triples/sentence                      1.91         1.90  (-0.01)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   16234  ( 63.4%)  #############
+  2 triple(s):    4042  ( 15.8%)  ###
+  3 triple(s):    2008  (  7.8%)  ##
+  4 triple(s):    1248  (  4.9%)  #
+  5+ triple(s):   2086  (  8.1%)  ##
+  --- After ---
+  1 triple(s):   16282  ( 63.6%)  #############
+  2 triple(s):    4078  ( 15.9%)  ###
+  3 triple(s):    1977  (  7.7%)  ##
+  4 triple(s):    1226  (  4.8%)  #
+  5+ triple(s):   2055  (  8.0%)  ##
+
+  Top 3 sentences by triple count:
+    Before: [22, 20, 19]
+    After:  [22, 20, 18]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+######################################################################
+  CATEGORY: FILM
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 115
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                43206           43206  (+0)
+  Triples total                           104566        104451  (-115)
+  Triples 1-hop                            73999           73999  (+0)
+  Triples 2-hop                            30567         30452  (-115)
+  Avg triples/sentence                      2.42         2.42  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   22739  ( 52.6%)  ###########
+  2 triple(s):    8139  ( 18.8%)  ####
+  3 triple(s):    4527  ( 10.5%)  ##
+  4 triple(s):    2437  (  5.6%)  #
+  5+ triple(s):   5364  ( 12.4%)  ##
+  --- After ---
+  1 triple(s):   22752  ( 52.7%)  ###########
+  2 triple(s):    8149  ( 18.9%)  ####
+  3 triple(s):    4520  ( 10.5%)  ##
+  4 triple(s):    2441  (  5.6%)  #
+  5+ triple(s):   5344  ( 12.4%)  ##
+
+  Top 3 sentences by triple count:
+    Before: [38, 37, 36]
+    After:  [38, 37, 36]
+
+  % sentences with >20 triples:
+    Before: 0.2%  ->  After: 0.2%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 30359
+  Sentences dropped        : 15914
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                43206       27292  (-15914)
+  Triples total                           104566       74207  (-30359)
+  Triples 1-hop                            73999       47805  (-26194)
+  Triples 2-hop                            30567        26402  (-4165)
+  Avg triples/sentence                      2.42         2.72  (+0.30)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   22739  ( 52.6%)  ###########
+  2 triple(s):    8139  ( 18.8%)  ####
+  3 triple(s):    4527  ( 10.5%)  ##
+  4 triple(s):    2437  (  5.6%)  #
+  5+ triple(s):   5364  ( 12.4%)  ##
+  --- After ---
+  1 triple(s):   11363  ( 41.6%)  ########
+  2 triple(s):    6537  ( 24.0%)  #####
+  3 triple(s):    3290  ( 12.1%)  ##
+  4 triple(s):    1983  (  7.3%)  #
+  5+ triple(s):   4119  ( 15.1%)  ###
+
+  Top 3 sentences by triple count:
+    Before: [38, 37, 36]
+    After:  [35, 34, 34]
+
+  % sentences with >20 triples:
+    Before: 0.2%  ->  After: 0.3%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 4115
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                43206           43206  (+0)
+  Triples total                           104566       100451  (-4115)
+  Triples 1-hop                            73999         73853  (-146)
+  Triples 2-hop                            30567        26598  (-3969)
+  Avg triples/sentence                      2.42         2.32  (-0.10)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   22739  ( 52.6%)  ###########
+  2 triple(s):    8139  ( 18.8%)  ####
+  3 triple(s):    4527  ( 10.5%)  ##
+  4 triple(s):    2437  (  5.6%)  #
+  5+ triple(s):   5364  ( 12.4%)  ##
+  --- After ---
+  1 triple(s):   22834  ( 52.8%)  ###########
+  2 triple(s):    8346  ( 19.3%)  ####
+  3 triple(s):    4587  ( 10.6%)  ##
+  4 triple(s):    2426  (  5.6%)  #
+  5+ triple(s):   5013  ( 11.6%)  ##
+
+  Top 3 sentences by triple count:
+    Before: [38, 37, 36]
+    After:  [33, 33, 32]
+
+  % sentences with >20 triples:
+    Before: 0.2%  ->  After: 0.1%
+
+######################################################################
+  CATEGORY: HUMAN
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 425
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                60983           60983  (+0)
+  Triples total                           126045        125620  (-425)
+  Triples 1-hop                            82518           82518  (+0)
+  Triples 2-hop                            43527         43102  (-425)
+  Avg triples/sentence                      2.07         2.06  (-0.01)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   29237  ( 47.9%)  ##########
+  2 triple(s):   16483  ( 27.0%)  #####
+  3 triple(s):    7398  ( 12.1%)  ##
+  4 triple(s):    3633  (  6.0%)  #
+  5+ triple(s):   4232  (  6.9%)  #
+  --- After ---
+  1 triple(s):   29529  ( 48.4%)  ##########
+  2 triple(s):   16254  ( 26.7%)  #####
+  3 triple(s):    7362  ( 12.1%)  ##
+  4 triple(s):    3625  (  5.9%)  #
+  5+ triple(s):   4213  (  6.9%)  #
+
+  Top 3 sentences by triple count:
+    Before: [39, 31, 30]
+    After:  [39, 31, 30]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 10139
+  Sentences dropped        : 991
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                60983         59992  (-991)
+  Triples total                           126045      115906  (-10139)
+  Triples 1-hop                            82518        81188  (-1330)
+  Triples 2-hop                            43527        34718  (-8809)
+  Avg triples/sentence                      2.07         1.93  (-0.13)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   29237  ( 47.9%)  ##########
+  2 triple(s):   16483  ( 27.0%)  #####
+  3 triple(s):    7398  ( 12.1%)  ##
+  4 triple(s):    3633  (  6.0%)  #
+  5+ triple(s):   4232  (  6.9%)  #
+  --- After ---
+  1 triple(s):   31485  ( 52.5%)  ##########
+  2 triple(s):   15463  ( 25.8%)  #####
+  3 triple(s):    6604  ( 11.0%)  ##
+  4 triple(s):    3082  (  5.1%)  #
+  5+ triple(s):   3358  (  5.6%)  #
+
+  Top 3 sentences by triple count:
+    Before: [39, 31, 30]
+    After:  [37, 30, 28]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 483
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                60983           60983  (+0)
+  Triples total                           126045        125562  (-483)
+  Triples 1-hop                            82518         82409  (-109)
+  Triples 2-hop                            43527         43153  (-374)
+  Avg triples/sentence                      2.07         2.06  (-0.01)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   29237  ( 47.9%)  ##########
+  2 triple(s):   16483  ( 27.0%)  #####
+  3 triple(s):    7398  ( 12.1%)  ##
+  4 triple(s):    3633  (  6.0%)  #
+  5+ triple(s):   4232  (  6.9%)  #
+  --- After ---
+  1 triple(s):   29268  ( 48.0%)  ##########
+  2 triple(s):   16493  ( 27.0%)  #####
+  3 triple(s):    7416  ( 12.2%)  ##
+  4 triple(s):    3642  (  6.0%)  #
+  5+ triple(s):   4164  (  6.8%)  #
+
+  Top 3 sentences by triple count:
+    Before: [39, 31, 30]
+    After:  [39, 31, 23]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+######################################################################
+  CATEGORY: RIVER
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 63
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                28772           28772  (+0)
+  Triples total                            60484          60421  (-63)
+  Triples 1-hop                            40407           40407  (+0)
+  Triples 2-hop                            20077          20014  (-63)
+  Avg triples/sentence                      2.10         2.10  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   17020  ( 59.2%)  ############
+  2 triple(s):    4671  ( 16.2%)  ###
+  3 triple(s):    2682  (  9.3%)  ##
+  4 triple(s):    1590  (  5.5%)  #
+  5+ triple(s):   2809  (  9.8%)  ##
+  --- After ---
+  1 triple(s):   17021  ( 59.2%)  ############
+  2 triple(s):    4678  ( 16.3%)  ###
+  3 triple(s):    2676  (  9.3%)  ##
+  4 triple(s):    1591  (  5.5%)  #
+  5+ triple(s):   2806  (  9.8%)  ##
+
+  Top 3 sentences by triple count:
+    Before: [30, 29, 28]
+    After:  [30, 29, 28]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 31508
+  Sentences dropped        : 16973
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                28772       11799  (-16973)
+  Triples total                            60484       28976  (-31508)
+  Triples 1-hop                            40407       14101  (-26306)
+  Triples 2-hop                            20077        14875  (-5202)
+  Avg triples/sentence                      2.10         2.46  (+0.35)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   17020  ( 59.2%)  ############
+  2 triple(s):    4671  ( 16.2%)  ###
+  3 triple(s):    2682  (  9.3%)  ##
+  4 triple(s):    1590  (  5.5%)  #
+  5+ triple(s):   2809  (  9.8%)  ##
+  --- After ---
+  1 triple(s):    5439  ( 46.1%)  #########
+  2 triple(s):    2783  ( 23.6%)  #####
+  3 triple(s):    1175  ( 10.0%)  ##
+  4 triple(s):     869  (  7.4%)  #
+  5+ triple(s):   1533  ( 13.0%)  ###
+
+  Top 3 sentences by triple count:
+    Before: [30, 29, 28]
+    After:  [28, 28, 27]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.1%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 96
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                28772           28772  (+0)
+  Triples total                            60484          60388  (-96)
+  Triples 1-hop                            40407          40359  (-48)
+  Triples 2-hop                            20077          20029  (-48)
+  Avg triples/sentence                      2.10         2.10  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   17020  ( 59.2%)  ############
+  2 triple(s):    4671  ( 16.2%)  ###
+  3 triple(s):    2682  (  9.3%)  ##
+  4 triple(s):    1590  (  5.5%)  #
+  5+ triple(s):   2809  (  9.8%)  ##
+  --- After ---
+  1 triple(s):   17028  ( 59.2%)  ############
+  2 triple(s):    4675  ( 16.2%)  ###
+  3 triple(s):    2681  (  9.3%)  ##
+  4 triple(s):    1596  (  5.5%)  #
+  5+ triple(s):   2792  (  9.7%)  ##
+
+  Top 3 sentences by triple count:
+    Before: [30, 29, 28]
+    After:  [30, 29, 28]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+######################################################################
+  CATEGORY: MOUNTAIN
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 65
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 8002            8002  (+0)
+  Triples total                            15035          14970  (-65)
+  Triples 1-hop                            11480           11480  (+0)
+  Triples 2-hop                             3555           3490  (-65)
+  Avg triples/sentence                      1.88         1.87  (-0.01)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    4934  ( 61.7%)  ############
+  2 triple(s):    1243  ( 15.5%)  ###
+  3 triple(s):     904  ( 11.3%)  ##
+  4 triple(s):     378  (  4.7%)  #
+  5+ triple(s):    543  (  6.8%)  #
+  --- After ---
+  1 triple(s):    4938  ( 61.7%)  ############
+  2 triple(s):    1243  ( 15.5%)  ###
+  3 triple(s):     923  ( 11.5%)  ##
+  4 triple(s):     366  (  4.6%)  #
+  5+ triple(s):    532  (  6.6%)  #
+
+  Top 3 sentences by triple count:
+    Before: [15, 14, 14]
+    After:  [15, 14, 14]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 5748
+  Sentences dropped        : 3278
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 8002         4724  (-3278)
+  Triples total                            15035         9287  (-5748)
+  Triples 1-hop                            11480         6002  (-5478)
+  Triples 2-hop                             3555          3285  (-270)
+  Avg triples/sentence                      1.88         1.97  (+0.09)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    4934  ( 61.7%)  ############
+  2 triple(s):    1243  ( 15.5%)  ###
+  3 triple(s):     904  ( 11.3%)  ##
+  4 triple(s):     378  (  4.7%)  #
+  5+ triple(s):    543  (  6.8%)  #
+  --- After ---
+  1 triple(s):    2536  ( 53.7%)  ###########
+  2 triple(s):    1180  ( 25.0%)  #####
+  3 triple(s):     386  (  8.2%)  ##
+  4 triple(s):     278  (  5.9%)  #
+  5+ triple(s):    344  (  7.3%)  #
+
+  Top 3 sentences by triple count:
+    Before: [15, 14, 14]
+    After:  [15, 13, 13]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 11
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 8002            8002  (+0)
+  Triples total                            15035          15024  (-11)
+  Triples 1-hop                            11480           11478  (-2)
+  Triples 2-hop                             3555            3546  (-9)
+  Avg triples/sentence                      1.88         1.88  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    4934  ( 61.7%)  ############
+  2 triple(s):    1243  ( 15.5%)  ###
+  3 triple(s):     904  ( 11.3%)  ##
+  4 triple(s):     378  (  4.7%)  #
+  5+ triple(s):    543  (  6.8%)  #
+  --- After ---
+  1 triple(s):    4935  ( 61.7%)  ############
+  2 triple(s):    1245  ( 15.6%)  ###
+  3 triple(s):     902  ( 11.3%)  ##
+  4 triple(s):     378  (  4.7%)  #
+  5+ triple(s):    542  (  6.8%)  #
+
+  Top 3 sentences by triple count:
+    Before: [15, 14, 14]
+    After:  [15, 14, 14]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+######################################################################
+  CATEGORY: BUILDING
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 7
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                12204           12204  (+0)
+  Triples total                            23954           23947  (-7)
+  Triples 1-hop                            18166           18166  (+0)
+  Triples 2-hop                             5788            5781  (-7)
+  Avg triples/sentence                      1.96         1.96  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    6777  ( 55.5%)  ###########
+  2 triple(s):    2666  ( 21.8%)  ####
+  3 triple(s):    1229  ( 10.1%)  ##
+  4 triple(s):     667  (  5.5%)  #
+  5+ triple(s):    865  (  7.1%)  #
+  --- After ---
+  1 triple(s):    6777  ( 55.5%)  ###########
+  2 triple(s):    2667  ( 21.9%)  ####
+  3 triple(s):    1230  ( 10.1%)  ##
+  4 triple(s):     668  (  5.5%)  #
+  5+ triple(s):    862  (  7.1%)  #
+
+  Top 3 sentences by triple count:
+    Before: [16, 15, 14]
+    After:  [16, 15, 14]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 10913
+  Sentences dropped        : 5459
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                12204         6745  (-5459)
+  Triples total                            23954       13041  (-10913)
+  Triples 1-hop                            18166         8463  (-9703)
+  Triples 2-hop                             5788         4578  (-1210)
+  Avg triples/sentence                      1.96         1.93  (-0.03)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    6777  ( 55.5%)  ###########
+  2 triple(s):    2666  ( 21.8%)  ####
+  3 triple(s):    1229  ( 10.1%)  ##
+  4 triple(s):     667  (  5.5%)  #
+  5+ triple(s):    865  (  7.1%)  #
+  --- After ---
+  1 triple(s):    3811  ( 56.5%)  ###########
+  2 triple(s):    1426  ( 21.1%)  ####
+  3 triple(s):     670  (  9.9%)  ##
+  4 triple(s):     364  (  5.4%)  #
+  5+ triple(s):    474  (  7.0%)  #
+
+  Top 3 sentences by triple count:
+    Before: [16, 15, 14]
+    After:  [14, 13, 12]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 33
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                12204           12204  (+0)
+  Triples total                            23954          23921  (-33)
+  Triples 1-hop                            18166          18155  (-11)
+  Triples 2-hop                             5788           5766  (-22)
+  Avg triples/sentence                      1.96         1.96  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    6777  ( 55.5%)  ###########
+  2 triple(s):    2666  ( 21.8%)  ####
+  3 triple(s):    1229  ( 10.1%)  ##
+  4 triple(s):     667  (  5.5%)  #
+  5+ triple(s):    865  (  7.1%)  #
+  --- After ---
+  1 triple(s):    6780  ( 55.6%)  ###########
+  2 triple(s):    2674  ( 21.9%)  ####
+  3 triple(s):    1223  ( 10.0%)  ##
+  4 triple(s):     666  (  5.5%)  #
+  5+ triple(s):    861  (  7.1%)  #
+
+  Top 3 sentences by triple count:
+    Before: [16, 15, 14]
+    After:  [16, 15, 14]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+######################################################################
+  CATEGORY: BUSINESS
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 174
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                20713           20713  (+0)
+  Triples total                            38986         38812  (-174)
+  Triples 1-hop                            27617           27608  (-9)
+  Triples 2-hop                            11369         11204  (-165)
+  Avg triples/sentence                      1.88         1.87  (-0.01)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   11996  ( 57.9%)  ############
+  2 triple(s):    4484  ( 21.6%)  ####
+  3 triple(s):    1982  (  9.6%)  ##
+  4 triple(s):    1041  (  5.0%)  #
+  5+ triple(s):   1210  (  5.8%)  #
+  --- After ---
+  1 triple(s):   12058  ( 58.2%)  ############
+  2 triple(s):    4442  ( 21.4%)  ####
+  3 triple(s):    1972  (  9.5%)  ##
+  4 triple(s):    1034  (  5.0%)  #
+  5+ triple(s):   1203  (  5.8%)  #
+
+  Top 3 sentences by triple count:
+    Before: [30, 23, 22]
+    After:  [30, 22, 21]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 10150
+  Sentences dropped        : 5457
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                20713        15256  (-5457)
+  Triples total                            38986       28836  (-10150)
+  Triples 1-hop                            27617        19754  (-7863)
+  Triples 2-hop                            11369         9082  (-2287)
+  Avg triples/sentence                      1.88         1.89  (+0.01)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   11996  ( 57.9%)  ############
+  2 triple(s):    4484  ( 21.6%)  ####
+  3 triple(s):    1982  (  9.6%)  ##
+  4 triple(s):    1041  (  5.0%)  #
+  5+ triple(s):   1210  (  5.8%)  #
+  --- After ---
+  1 triple(s):    8683  ( 56.9%)  ###########
+  2 triple(s):    3411  ( 22.4%)  ####
+  3 triple(s):    1527  ( 10.0%)  ##
+  4 triple(s):     759  (  5.0%)  #
+  5+ triple(s):    876  (  5.7%)  #
+
+  Top 3 sentences by triple count:
+    Before: [30, 23, 22]
+    After:  [29, 23, 22]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 131
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                20713           20713  (+0)
+  Triples total                            38986         38855  (-131)
+  Triples 1-hop                            27617          27528  (-89)
+  Triples 2-hop                            11369          11327  (-42)
+  Avg triples/sentence                      1.88         1.88  (-0.01)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):   11996  ( 57.9%)  ############
+  2 triple(s):    4484  ( 21.6%)  ####
+  3 triple(s):    1982  (  9.6%)  ##
+  4 triple(s):    1041  (  5.0%)  #
+  5+ triple(s):   1210  (  5.8%)  #
+  --- After ---
+  1 triple(s):   12027  ( 58.1%)  ############
+  2 triple(s):    4472  ( 21.6%)  ####
+  3 triple(s):    1978  (  9.5%)  ##
+  4 triple(s):    1041  (  5.0%)  #
+  5+ triple(s):   1195  (  5.8%)  #
+
+  Top 3 sentences by triple count:
+    Before: [30, 23, 22]
+    After:  [30, 23, 22]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+######################################################################
+  CATEGORY: HUMAN_SETTLEMENT
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 26
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 6569            6569  (+0)
+  Triples total                            16127          16101  (-26)
+  Triples 1-hop                             9085            9084  (-1)
+  Triples 2-hop                             7042           7017  (-25)
+  Avg triples/sentence                      2.46         2.45  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    2866  ( 43.6%)  #########
+  2 triple(s):    1589  ( 24.2%)  #####
+  3 triple(s):     711  ( 10.8%)  ##
+  4 triple(s):     555  (  8.4%)  ##
+  5+ triple(s):    848  ( 12.9%)  ###
+  --- After ---
+  1 triple(s):    2873  ( 43.7%)  #########
+  2 triple(s):    1591  ( 24.2%)  #####
+  3 triple(s):     705  ( 10.7%)  ##
+  4 triple(s):     554  (  8.4%)  ##
+  5+ triple(s):    846  ( 12.9%)  ###
+
+  Top 3 sentences by triple count:
+    Before: [31, 31, 30]
+    After:  [31, 31, 30]
+
+  % sentences with >20 triples:
+    Before: 0.2%  ->  After: 0.2%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 3350
+  Sentences dropped        : 1818
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 6569         4751  (-1818)
+  Triples total                            16127        12777  (-3350)
+  Triples 1-hop                             9085         6517  (-2568)
+  Triples 2-hop                             7042          6260  (-782)
+  Avg triples/sentence                      2.46         2.69  (+0.23)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    2866  ( 43.6%)  #########
+  2 triple(s):    1589  ( 24.2%)  #####
+  3 triple(s):     711  ( 10.8%)  ##
+  4 triple(s):     555  (  8.4%)  ##
+  5+ triple(s):    848  ( 12.9%)  ###
+  --- After ---
+  1 triple(s):    1669  ( 35.1%)  #######
+  2 triple(s):    1252  ( 26.4%)  #####
+  3 triple(s):     607  ( 12.8%)  ###
+  4 triple(s):     523  ( 11.0%)  ##
+  5+ triple(s):    700  ( 14.7%)  ###
+
+  Top 3 sentences by triple count:
+    Before: [31, 31, 30]
+    After:  [31, 31, 30]
+
+  % sentences with >20 triples:
+    Before: 0.2%  ->  After: 0.2%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 69
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 6569            6569  (+0)
+  Triples total                            16127          16058  (-69)
+  Triples 1-hop                             9085           9048  (-37)
+  Triples 2-hop                             7042           7010  (-32)
+  Avg triples/sentence                      2.46         2.44  (-0.01)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    2866  ( 43.6%)  #########
+  2 triple(s):    1589  ( 24.2%)  #####
+  3 triple(s):     711  ( 10.8%)  ##
+  4 triple(s):     555  (  8.4%)  ##
+  5+ triple(s):    848  ( 12.9%)  ###
+  --- After ---
+  1 triple(s):    2870  ( 43.7%)  #########
+  2 triple(s):    1609  ( 24.5%)  #####
+  3 triple(s):     706  ( 10.7%)  ##
+  4 triple(s):     542  (  8.3%)  ##
+  5+ triple(s):    842  ( 12.8%)  ###
+
+  Top 3 sentences by triple count:
+    Before: [31, 31, 30]
+    After:  [31, 31, 30]
+
+  % sentences with >20 triples:
+    Before: 0.2%  ->  After: 0.2%
+
+######################################################################
+  CATEGORY: LITERARY_WORK
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 4
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                16150           16150  (+0)
+  Triples total                            43133           43129  (-4)
+  Triples 1-hop                            25665           25665  (+0)
+  Triples 2-hop                            17468           17464  (-4)
+  Avg triples/sentence                      2.67         2.67  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    6327  ( 39.2%)  ########
+  2 triple(s):    4007  ( 24.8%)  #####
+  3 triple(s):    2216  ( 13.7%)  ###
+  4 triple(s):    1236  (  7.7%)  ##
+  5+ triple(s):   2364  ( 14.6%)  ###
+  --- After ---
+  1 triple(s):    6329  ( 39.2%)  ########
+  2 triple(s):    4005  ( 24.8%)  #####
+  3 triple(s):    2217  ( 13.7%)  ###
+  4 triple(s):    1235  (  7.6%)  ##
+  5+ triple(s):   2364  ( 14.6%)  ###
+
+  Top 3 sentences by triple count:
+    Before: [58, 37, 37]
+    After:  [58, 37, 37]
+
+  % sentences with >20 triples:
+    Before: 0.1%  ->  After: 0.1%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 1773
+  Sentences dropped        : 391
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                16150         15759  (-391)
+  Triples total                            43133        41360  (-1773)
+  Triples 1-hop                            25665         24867  (-798)
+  Triples 2-hop                            17468         16493  (-975)
+  Avg triples/sentence                      2.67         2.62  (-0.05)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    6327  ( 39.2%)  ########
+  2 triple(s):    4007  ( 24.8%)  #####
+  3 triple(s):    2216  ( 13.7%)  ###
+  4 triple(s):    1236  (  7.7%)  ##
+  5+ triple(s):   2364  ( 14.6%)  ###
+  --- After ---
+  1 triple(s):    6388  ( 40.5%)  ########
+  2 triple(s):    3792  ( 24.1%)  #####
+  3 triple(s):    2157  ( 13.7%)  ###
+  4 triple(s):    1181  (  7.5%)  #
+  5+ triple(s):   2241  ( 14.2%)  ###
+
+  Top 3 sentences by triple count:
+    Before: [58, 37, 37]
+    After:  [58, 37, 37]
+
+  % sentences with >20 triples:
+    Before: 0.1%  ->  After: 0.1%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 2673
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                16150           16150  (+0)
+  Triples total                            43133        40460  (-2673)
+  Triples 1-hop                            25665        24237  (-1428)
+  Triples 2-hop                            17468        16223  (-1245)
+  Avg triples/sentence                      2.67         2.51  (-0.17)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    6327  ( 39.2%)  ########
+  2 triple(s):    4007  ( 24.8%)  #####
+  3 triple(s):    2216  ( 13.7%)  ###
+  4 triple(s):    1236  (  7.7%)  ##
+  5+ triple(s):   2364  ( 14.6%)  ###
+  --- After ---
+  1 triple(s):    6429  ( 39.8%)  ########
+  2 triple(s):    4233  ( 26.2%)  #####
+  3 triple(s):    2218  ( 13.7%)  ###
+  4 triple(s):    1186  (  7.3%)  #
+  5+ triple(s):   2084  ( 12.9%)  ###
+
+  Top 3 sentences by triple count:
+    Before: [58, 37, 37]
+    After:  [24, 23, 20]
+
+  % sentences with >20 triples:
+    Before: 0.1%  ->  After: 0.0%
+
+######################################################################
+  CATEGORY: CHEMICAL
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 0
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                   93              93  (+0)
+  Triples total                              142             142  (+0)
+  Triples 1-hop                              133             133  (+0)
+  Triples 2-hop                                9               9  (+0)
+  Avg triples/sentence                      1.53         1.53  (+0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):      59  ( 63.4%)  #############
+  2 triple(s):      22  ( 23.7%)  #####
+  3 triple(s):       9  (  9.7%)  ##
+  4 triple(s):       3  (  3.2%)  #
+  5+ triple(s):      0  (  0.0%)  
+  --- After ---
+  1 triple(s):      59  ( 63.4%)  #############
+  2 triple(s):      22  ( 23.7%)  #####
+  3 triple(s):       9  (  9.7%)  ##
+  4 triple(s):       3  (  3.2%)  #
+  5+ triple(s):      0  (  0.0%)  
+
+  Top 3 sentences by triple count:
+    Before: [4, 4, 4]
+    After:  [4, 4, 4]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 5
+  Sentences dropped        : 5
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                   93              88  (-5)
+  Triples total                              142             137  (-5)
+  Triples 1-hop                              133             128  (-5)
+  Triples 2-hop                                9               9  (+0)
+  Avg triples/sentence                      1.53         1.56  (+0.03)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):      59  ( 63.4%)  #############
+  2 triple(s):      22  ( 23.7%)  #####
+  3 triple(s):       9  (  9.7%)  ##
+  4 triple(s):       3  (  3.2%)  #
+  5+ triple(s):      0  (  0.0%)  
+  --- After ---
+  1 triple(s):      54  ( 61.4%)  ############
+  2 triple(s):      22  ( 25.0%)  #####
+  3 triple(s):       9  ( 10.2%)  ##
+  4 triple(s):       3  (  3.4%)  #
+  5+ triple(s):      0  (  0.0%)  
+
+  Top 3 sentences by triple count:
+    Before: [4, 4, 4]
+    After:  [4, 4, 4]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 0
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                   93              93  (+0)
+  Triples total                              142             142  (+0)
+  Triples 1-hop                              133             133  (+0)
+  Triples 2-hop                                9               9  (+0)
+  Avg triples/sentence                      1.53         1.53  (+0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):      59  ( 63.4%)  #############
+  2 triple(s):      22  ( 23.7%)  #####
+  3 triple(s):       9  (  9.7%)  ##
+  4 triple(s):       3  (  3.2%)  #
+  5+ triple(s):      0  (  0.0%)  
+  --- After ---
+  1 triple(s):      59  ( 63.4%)  #############
+  2 triple(s):      22  ( 23.7%)  #####
+  3 triple(s):       9  (  9.7%)  ##
+  4 triple(s):       3  (  3.2%)  #
+  5+ triple(s):      0  (  0.0%)  
+
+  Top 3 sentences by triple count:
+    Before: [4, 4, 4]
+    After:  [4, 4, 4]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+######################################################################
+  CATEGORY: ASTEROID
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 1
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 1935            1935  (+0)
+  Triples total                             2860            2859  (-1)
+  Triples 1-hop                             2798            2798  (+0)
+  Triples 2-hop                               62              61  (-1)
+  Avg triples/sentence                      1.48         1.48  (-0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    1172  ( 60.6%)  ############
+  2 triple(s):     626  ( 32.4%)  ######
+  3 triple(s):     116  (  6.0%)  #
+  4 triple(s):      17  (  0.9%)  
+  5+ triple(s):      4  (  0.2%)  
+  --- After ---
+  1 triple(s):    1173  ( 60.6%)  ############
+  2 triple(s):     625  ( 32.3%)  ######
+  3 triple(s):     116  (  6.0%)  #
+  4 triple(s):      17  (  0.9%)  
+  5+ triple(s):      4  (  0.2%)  
+
+  Top 3 sentences by triple count:
+    Before: [5, 5, 5]
+    After:  [5, 5, 5]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 1275
+  Sentences dropped        : 664
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 1935          1271  (-664)
+  Triples total                             2860         1585  (-1275)
+  Triples 1-hop                             2798         1536  (-1262)
+  Triples 2-hop                               62             49  (-13)
+  Avg triples/sentence                      1.48         1.25  (-0.23)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    1172  ( 60.6%)  ############
+  2 triple(s):     626  ( 32.4%)  ######
+  3 triple(s):     116  (  6.0%)  #
+  4 triple(s):      17  (  0.9%)  
+  5+ triple(s):      4  (  0.2%)  
+  --- After ---
+  1 triple(s):    1007  ( 79.2%)  ################
+  2 triple(s):     223  ( 17.5%)  ####
+  3 triple(s):      33  (  2.6%)  #
+  4 triple(s):       7  (  0.6%)  
+  5+ triple(s):      1  (  0.1%)  
+
+  Top 3 sentences by triple count:
+    Before: [5, 5, 5]
+    After:  [5, 4, 4]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 0
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 1935            1935  (+0)
+  Triples total                             2860            2860  (+0)
+  Triples 1-hop                             2798            2798  (+0)
+  Triples 2-hop                               62              62  (+0)
+  Avg triples/sentence                      1.48         1.48  (+0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    1172  ( 60.6%)  ############
+  2 triple(s):     626  ( 32.4%)  ######
+  3 triple(s):     116  (  6.0%)  #
+  4 triple(s):      17  (  0.9%)  
+  5+ triple(s):      4  (  0.2%)  
+  --- After ---
+  1 triple(s):    1172  ( 60.6%)  ############
+  2 triple(s):     626  ( 32.4%)  ######
+  3 triple(s):     116  (  6.0%)  #
+  4 triple(s):      17  (  0.9%)  
+  5+ triple(s):      4  (  0.2%)  
+
+  Top 3 sentences by triple count:
+    Before: [5, 5, 5]
+    After:  [5, 5, 5]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+######################################################################
+  CATEGORY: GENE
+######################################################################
+
+======================================================================
+  Op1: Self-reference filter (country / product or material produced)
+======================================================================
+  Triples removed          : 0
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 3004            3004  (+0)
+  Triples total                             3685            3685  (+0)
+  Triples 1-hop                             3632            3632  (+0)
+  Triples 2-hop                               53              53  (+0)
+  Avg triples/sentence                      1.23         1.23  (+0.00)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    2459  ( 81.9%)  ################
+  2 triple(s):     443  ( 14.7%)  ###
+  3 triple(s):      81  (  2.7%)  #
+  4 triple(s):      16  (  0.5%)  
+  5+ triple(s):      5  (  0.2%)  
+  --- After ---
+  1 triple(s):    2459  ( 81.9%)  ################
+  2 triple(s):     443  ( 14.7%)  ###
+  3 triple(s):      81  (  2.7%)  #
+  4 triple(s):      16  (  0.5%)  
+  5+ triple(s):      5  (  0.2%)  
+
+  Top 3 sentences by triple count:
+    Before: [9, 8, 6]
+    After:  [9, 8, 6]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op2: Ontology predicate filter (instance of P31 / subclass of P279)
+======================================================================
+  Triples removed          : 2739
+  Sentences dropped        : 2253
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 3004          751  (-2253)
+  Triples total                             3685          946  (-2739)
+  Triples 1-hop                             3632          905  (-2727)
+  Triples 2-hop                               53             41  (-12)
+  Avg triples/sentence                      1.23         1.26  (+0.03)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    2459  ( 81.9%)  ################
+  2 triple(s):     443  ( 14.7%)  ###
+  3 triple(s):      81  (  2.7%)  #
+  4 triple(s):      16  (  0.5%)  
+  5+ triple(s):      5  (  0.2%)  
+  --- After ---
+  1 triple(s):     604  ( 80.4%)  ################
+  2 triple(s):     115  ( 15.3%)  ###
+  3 triple(s):      25  (  3.3%)  #
+  4 triple(s):       3  (  0.4%)  
+  5+ triple(s):      4  (  0.5%)  
+
+  Top 3 sentences by triple count:
+    Before: [9, 8, 6]
+    After:  [8, 6, 6]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
+
+======================================================================
+  Op3: Label-level dedup (keep first triple per unique label combo)
+======================================================================
+  Triples removed          : 61
+
+  Metric                                  Before        After (change)
+  -------------------------------------------------------------------
+  Sentences                                 3004            3004  (+0)
+  Triples total                             3685           3624  (-61)
+  Triples 1-hop                             3632           3571  (-61)
+  Triples 2-hop                               53              53  (+0)
+  Avg triples/sentence                      1.23         1.21  (-0.02)
+
+  [ TRIPLE COUNT DISTRIBUTION ] Before -> After
+  --- Before ---
+  1 triple(s):    2459  ( 81.9%)  ################
+  2 triple(s):     443  ( 14.7%)  ###
+  3 triple(s):      81  (  2.7%)  #
+  4 triple(s):      16  (  0.5%)  
+  5+ triple(s):      5  (  0.2%)  
+  --- After ---
+  1 triple(s):    2472  ( 82.3%)  ################
+  2 triple(s):     465  ( 15.5%)  ###
+  3 triple(s):      57  (  1.9%)  
+  4 triple(s):       7  (  0.2%)  
+  5+ triple(s):      3  (  0.1%)  
+
+  Top 3 sentences by triple count:
+    Before: [9, 8, 6]
+    After:  [9, 8, 6]
+
+  % sentences with >20 triples:
+    Before: 0.0%  ->  After: 0.0%
