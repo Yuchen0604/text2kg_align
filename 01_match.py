@@ -1,20 +1,22 @@
 # usage: python 01_match.py --category album --round 2 --entity_num 300 --part 1
-import os
 import json
 import logging
 import re
 import csv
 import argparse
 from pathlib import Path
+from typing import Optional, List
 
-def get_wikidata_id(folder_name: str) -> str | None:
+logger = logging.getLogger(__name__)
+
+def get_wikidata_id(folder_name: str) -> Optional[str]:
     """从文件夹名称中提取 Wikidata ID (Qxxx)。"""
     match = re.match(r'^(Q\d+)_', folder_name)
     if match:
         return match.group(1)
     return None
 
-def write_stats_to_csv(stats_data: list[dict], csv_path: Path):
+def write_stats_to_csv(stats_data: List[dict], csv_path: Path):
     """将汇总的统计数据写入 CSV 文件。"""
     if not stats_data:
         logger.info("没有统计数据可写入 CSV。")
@@ -58,7 +60,7 @@ def match_triples_with_sentences(base_path: Path, stats_csv_path: Path):
         for d in docs_root.iterdir():
             if d.is_dir():
                 parts = d.name.split('_')
-                qid_key = parts[0]  # 只取 Q12345
+                qid_key = parts[0]
                 docs_folder_map[qid_key] = d
 
     logger.info(f"Starting matching. Triples: {triples_root}, Docs: {docs_root}")
@@ -189,3 +191,50 @@ def match_triples_with_sentences(base_path: Path, stats_csv_path: Path):
                 "wikidata_id": qid,
                 "name": entity_name,
                 "total triples": total_triples,
+                "triples with at least one match": count_at_least_one,
+                "triples with zero matches": count_zero_match,
+                "triples with more than ten matches": count_more_than_ten,
+            })
+
+        except Exception as e:
+            logger.error(f"Failed to process {entity_folder_name}: {e}", exc_info=True)
+
+    write_stats_to_csv(global_stats, stats_csv_path)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description="Match triples with sentences based on category and round.")
+    parser.add_argument("--category", type=str, required=True, help="e.g., album")
+    parser.add_argument("--round", type=int, required=True, help="e.g., 2")
+    parser.add_argument("--entity_num", type=int, required=True, help="e.g., 300")
+    parser.add_argument("--part", type=int, default=1, help="e.g., 1")
+
+    args = parser.parse_args()
+
+    ROOT_PATH = Path(__file__).parent
+    SUB_DIR_NAME = f"{args.category}_round_{args.round}"
+    PART_DIR_NAME = f"{args.category}_round_{args.round}_{args.entity_num}_part_{args.part}"
+
+    BASE_WORKING_PATH = ROOT_PATH / SUB_DIR_NAME / PART_DIR_NAME
+
+    LOG_DIR = BASE_WORKING_PATH / "logs"
+    STATS_DIR = BASE_WORKING_PATH / "statistics"
+    LOG_DIR.mkdir(parents=True, exist_ok=True)
+    STATS_DIR.mkdir(parents=True, exist_ok=True)
+
+    LOG_FILE = LOG_DIR / "match_data_global.log"
+    STATS_CSV = STATS_DIR / "match_stats.csv"
+
+    logging.basicConfig(
+        level=logging.INFO,
+        format='%(asctime)s - %(levelname)s - %(message)s',
+        handlers=[
+            logging.FileHandler(LOG_FILE, mode='w', encoding='utf-8'),
+            logging.StreamHandler()
+        ]
+    )
+
+    if not BASE_WORKING_PATH.exists():
+        logger.error(f"工作目录不存在: {BASE_WORKING_PATH}")
+    else:
+        match_triples_with_sentences(BASE_WORKING_PATH, STATS_CSV)
