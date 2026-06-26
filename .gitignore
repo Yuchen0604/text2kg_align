@@ -2,3 +2,4 @@
 wiki_s2t_full.jsonl
 wiki_s2t_p99.jsonl
 qid_triple_cache.jsonl
+config.*
